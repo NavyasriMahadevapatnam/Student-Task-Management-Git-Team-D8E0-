@@ -27,18 +27,24 @@ class TaskAssignment:
         for assignment in self.assignments:
             print(assignment)
 
-    def update_priority(self, assignment_id, priority):
-        if priority not in ["High", "Medium", "Low"]:
-            print("Invalid priority.")
+    
+def update_priority(self, assignment_id, priority):
+    if priority not in ["High", "Medium", "Low"]:
+        print("Invalid priority. Choose High, Medium or Low.")
+        return
+
+    for assignment in self.assignments:
+        if assignment["id"] == assignment_id:
+            old_priority = assignment["priority"]
+            assignment["priority"] = priority
+
+            print(
+                f"Priority updated from {old_priority} "
+                f"to {priority} successfully."
+            )
             return
 
-        for assignment in self.assignments:
-            if assignment["id"] == assignment_id:
-                assignment["priority"] = priority
-                print("Priority updated successfully.")
-                return
-
-        print("Assignment not found.")
+    print(f"Assignment ID {assignment_id} not found.")
 
 
 if __name__ == "__main__":

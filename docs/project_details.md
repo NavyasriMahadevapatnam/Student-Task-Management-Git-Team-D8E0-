@@ -1,3 +1,4 @@
+
 # Project Details
 
 ## Project Name
@@ -12,3 +13,9 @@ Python, Git and GitHub
 - Task updating
 - Task deletion
 - Task status management
+
+## Student 2 Responsibilities
+- Task assignment
+- Priority management
+- Assignment viewing
+- Priority updating

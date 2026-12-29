@@ -1,4 +1,3 @@
-
 # Project Details
 
 ## Project Name
